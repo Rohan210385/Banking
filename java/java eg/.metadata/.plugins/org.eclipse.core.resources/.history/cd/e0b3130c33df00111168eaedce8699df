@@ -1,0 +1,22 @@
+package banking;
+
+import java.util.Scanner;
+
+public class Bankinginfo1 {
+
+	public static void main(String[] args) {
+		// TODO Auto-generated method stub\
+		Scanner sc = new Scanner(System.in);
+		String bankName = sc.nextLine();
+		long contactNo = sc.nextLong();
+		sc.nextLine();
+		String emailAddress = sc.nextLine();
+		boolean activeStatus = sc.nextBoolean();
+		System.out.println(bankName);
+		System.out.println(contactNo);
+		System.out.println(emailAddress);
+		System.out.println(activeStatus);
+
+	}
+
+}

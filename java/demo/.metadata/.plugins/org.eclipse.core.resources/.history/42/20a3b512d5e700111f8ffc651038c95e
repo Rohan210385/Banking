@@ -1,0 +1,54 @@
+package bankInfo;
+
+import java.time.LocalDateTime;
+import java.util.Scanner;
+
+public class BaankTransaction {
+	private static long txCounter=0;
+	private long txID=0;
+	private long accID;
+	private LocalDateTime txDateTime;
+	private String txType;
+	private double txAmmount;
+	private char txStatus='S';
+	
+	public long addTransaction(String type)
+	{
+		Scanner sc = new Scanner(System.in);
+		System.out.println("Enter Your Account ID:");
+		accID = sc.nextLong();
+		sc.nextLine();
+		System.out.println("Enter Deposit Ammount:");
+		txAmmount = sc.nextDouble();
+		sc.nextLine();
+		txType=type;
+		txDateTime=LocalDateTime.now();
+		txStatus='S';
+		txID=++txCounter;
+		
+		
+		
+		return txID;
+	}
+	
+	public long addTransaction(long ID, double ammount)
+	{
+		++txCounter;
+		txType="CR";
+		txID=txCounter;
+		txDateTime=LocalDateTime.now();
+		txStatus='S';
+		txAmmount=ammount;
+		accID=ID;
+		
+		return txID;
+	}
+
+	@Override
+	public String toString() {
+		return "BaankTransaction [txID=" + txID + ", accID=" + accID + ", txDateTime=" + txDateTime + ", txType="
+				+ txType + ", txAmmount=" + txAmmount + ", txStatus=" + txStatus + "]";
+	}
+	
+
+}

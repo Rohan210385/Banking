@@ -1,0 +1,4 @@
+INDEX VERSION 1.134+D:\it vedant project\java\demo\.metadata\.plugins\org.eclipse.jdt.core
+3270438089.index
+3221147138.index
+1865797976.index
